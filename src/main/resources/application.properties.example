@@ -1,0 +1,12 @@
+spring.application.name=MasterNotes
+server.port=8080
+
+# Database
+spring.datasource.url=jdbc:mysql://localhost:3306/masternotes
+spring.datasource.username=your-username
+spring.datasource.password=your-password
+
+# AWS
+aws.accessKey=YOUR_ACCESS_KEY
+aws.secretKey=YOUR_SECRET_KEY
+aws.region=ap-southeast-1
